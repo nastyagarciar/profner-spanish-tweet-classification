@@ -1,0 +1,35 @@
+# Model checkpoints and training artifacts
+modelo_profner/
+checkpoints/
+checkpoint-*/
+*.safetensors
+pytorch_model.bin
+
+# Generated row-level predictions
+results/test_predictions.tsv
+*predictions*.tsv
+
+# Archives
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
