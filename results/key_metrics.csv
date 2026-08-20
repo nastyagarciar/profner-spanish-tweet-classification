@@ -1,0 +1,15 @@
+metric,value
+training_documents,2786.0
+validation_documents,999.0
+training_positive_class,1393.0
+training_negative_class,1393.0
+validation_positive_class,238.0
+validation_negative_class,761.0
+validation_accuracy,0.9429429429429429
+validation_f1_positive,0.888015717092338
+validation_precision_positive,0.8339483394833949
+validation_recall_positive,0.9495798319327731
+training_epochs,4.0
+learning_rate,2e-05
+max_token_length,128.0
+test_rows_predicted,1001.0
